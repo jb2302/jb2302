@@ -72,8 +72,8 @@
 | Repository | Focus | Tech / Type | Status |
 |:---|:---|:---|:---|
 | **[jb2302-platform](https://jb2302.com)** | Engineered Reddit Marketing & Client Portal | `React 18` `Vite` `Supabase` | 🟢 `Live in Production` |
-| **[reddit-marketing-playbook](#)** | Systematic Guide to Forum Search Arbitrage | `Markdown` `AEO-Optimized` | 📖 `Open Framework` |
-| **[llms-txt-aeo-toolkit](#)** | AI Search Engine Discovery Manifest Generator | `TypeScript` `AEO/GEO` | ⚡ `Open Source` |
+| **[reddit-marketing-playbook](https://github.com/jb2302/jb2302)** | Systematic Guide to Forum Search Arbitrage | `Markdown` `AEO-Optimized` | 📖 `Open Framework` |
+| **[llms-txt-aeo-toolkit](https://github.com/jb2302/jb2302)** | AI Search Engine Discovery Manifest Generator | `TypeScript` `AEO/GEO` | ⚡ `Open Source` |
 
 ---
 
