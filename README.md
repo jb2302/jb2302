@@ -34,3 +34,14 @@
 * **Process:** [jb2302.com/process/](https://jb2302.com/process/)
 * **Telegram:** [@JB2302](https://t.me/JB2302)
 * **Email:** hello@jb2302.com
+
+
+
+## Open Source Tools
+
+| Repository | What It Does | Stack |
+| :--- | :--- | :--- |
+| [reddit-marketing-skills](https://github.com/jb2302/reddit-marketing-skills) | 7 Agent Skills (`SKILL.md`) and CLI helpers for rule-compliant Reddit marketing, Reddit SEO, and human-voice drafting. | Markdown, Node.js |
+| [reddit-seo-dorks](https://github.com/jb2302/reddit-seo-dorks) | Google search operator library, Node.js CLI, and browser generator for finding high-intent ranking Reddit threads. | Node.js, HTML/JS |
+| [subreddit-ops-kit](https://github.com/jb2302/subreddit-ops-kit) | Modular AutoModerator YAML rules, validator CLI, and `r/redditrequest` claim checklists. | YAML, Node.js |
+| [reddit-rss-intent-monitor](https://github.com/jb2302/reddit-rss-intent-monitor) | Zero-dependency self-hosted Reddit RSS monitor with Slack, Discord, Telegram, and webhook alerts. | Node.js, GitHub Actions |
